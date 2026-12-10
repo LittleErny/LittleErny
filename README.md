@@ -56,7 +56,7 @@ Course project at THD: eight teams each own a service and agree API contracts wi
 
 Team project (summer 2024, grade 1.0): we collected and labelled camera data, trained a road-following CNN and ran it on a Jetson Nano car on a physical track.
 
-`PyTorch` `OpenCV` `Jetson Nano` · [Repository →](https://github.com/LittleErny/JetRacer)
+`TensorFlow/Keras` `ONNX Runtime` `OpenCV` `Jetson Nano` · [Repository →](https://github.com/LittleErny/JetRacer)
 
 </details>
 
