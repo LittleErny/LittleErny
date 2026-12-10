@@ -54,7 +54,7 @@ Course project at THD: eight teams each own a service and agree API contracts wi
 <summary><b>🏎️ JetRacer</b> · a steering CNN on a real race car</summary>
 <br/>
 
-Team project (summer 2024, grade 1.0): we collected and labelled camera data, trained a road-following CNN and ran it on a Jetson Nano car on a physical track.
+Team project (summer 2024, grade 1.0): we collected and labelled camera data, trained a road-following CNN (first in PyTorch, then in TensorFlow/Keras for hardware compatibility) and ran it on a Jetson Nano car on a physical track.
 
 `TensorFlow/Keras` `ONNX Runtime` `OpenCV` `Jetson Nano` · [Repository →](https://github.com/LittleErny/JetRacer)
 
@@ -72,7 +72,7 @@ Team project (summer 2024, grade 1.0): we collected and labelled camera data, tr
 ### 🛠️ Toolkit
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,nextjs,postgres,docker,git,linux,pytorch,sklearn,latex&perline=11" alt="Python, FastAPI, TypeScript, Next.js, PostgreSQL, Docker, Git, Linux, PyTorch, scikit-learn, LaTeX" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,nextjs,postgres,docker,git,linux,pytorch,tensorflow,sklearn,latex&perline=12" alt="Python, FastAPI, TypeScript, Next.js, PostgreSQL, Docker, Git, Linux, PyTorch, TensorFlow, scikit-learn, LaTeX" />
 </p>
 
 Also: pandas · xarray · Dash/Plotly · Pyomo · Calliope · LLM APIs · MCP · n8n
