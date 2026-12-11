@@ -8,7 +8,7 @@ I build tools that turn complex data and models into usable software,<br/>with a
 
 <a href="https://avrutskii.de"><img src="https://img.shields.io/badge/Portfolio-avrutskii.de-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/mikhail-avrutskii-480041294/"><img src="https://img.shields.io/badge/LinkedIn-Mikhail_Avrutskii-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:apply.mi.avrutskii@gmail.com"><img src="https://img.shields.io/badge/Email-apply.mi.avrutskii-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:mi.avrutskii@gmail.com"><img src="https://img.shields.io/badge/Email-mi.avrutskii%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <img src="https://img.shields.io/badge/B.Sc._Artificial_Intelligence-THD_%C2%B7_March_2027-555?style=flat-square" alt="B.Sc. AI, THD, March 2027" />
 <img src="https://img.shields.io/badge/Open_to-full--time_roles_from_March_2027-2ea44f?style=flat-square" alt="Open to full-time roles from March 2027" />
